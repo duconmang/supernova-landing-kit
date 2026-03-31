@@ -2,7 +2,7 @@
 
 Welcome to the **Landing Collection** – a high-performance, ultra-premium UI kit featuring 10 meticulously crafted landing pages for modern SaaS products. Built with React, Vite, and Framer Motion, this collection is designed to help you launch stunning web applications with the highly sought-after "Wow" effect.
 
-![Landing Collection Demo](https://via.placeholder.com/1200x630/050507/ffffff?text=Landing+Collection+SaaS+UI+Kit)
+![Landing Collection Demo](https://supernova-landing-kit.pages.dev/)
 
 ## 💎 Features
 
